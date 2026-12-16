@@ -132,14 +132,14 @@ export const businessMenu: BusinessMenu = {
     { price: 89, groups: [{ items: ['חזה עוף', 'פיש אנד צ׳יפס'] }] },
     { price: 95, groups: [{ items: ['פרגית', 'שניצל'] }] },
     {
-      price: 99,
+      price: 107,
       groups: [
         { title: 'דגים', items: ['מושט / קאטפיש'] },
         { title: 'פירות ים', items: ['קלמרי', 'ראשי קלמרי', 'קלמרי וראשים'] },
       ],
     },
     {
-      price: 104,
+      price: 113,
       groups: [
         { title: 'דגים', items: ['סלמון', 'טונה', 'בורי'] },
         { title: 'פירות ים', items: ['שרימפס', 'גלאיה ל־1', 'אורז פירות ים', 'פסטה פירות ים', 'מרק פירות ים'] },
